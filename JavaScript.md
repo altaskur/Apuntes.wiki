@@ -1,8 +1,10 @@
-# 🏠 Página principal de JavaScipt
-
-## Métodos
+# Métodos
 * [[setInterval()]]
 * [[clearTimeout()]]
+* [[toLocaleDateString()]]
 
-## Objetos
+# Objetos
 * [[Date()]]
+
+# Operadores
+* [[Ternarios]]
