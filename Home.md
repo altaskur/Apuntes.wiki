@@ -1,3 +1,3 @@
-# 📚 Apuntes-JavaScript-y-Node.js wiki!
+# 📚 Apuntes wiki!
 
-* [[JavaScritp|JavaScript]]
+Bienvenida/o.
