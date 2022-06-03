@@ -1,1 +1,1 @@
- [[twitch] @Altaskur](https://www.twitch.tv/altaskur)
+ ![twitch @Altaskur ][[twitch] @Altaskur](https://www.twitch.tv/altaskur)
