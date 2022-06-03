@@ -18,7 +18,7 @@ Variable:
 let contador = window.setInterval( altasVariable );
 ```
 
-Relacionados
-***
-[[clearInterval()]]
-[[Funcion-flecha]]
+### Relacionados
+
+* [[clearInterval()]]
+* [[Funcion-flecha]]

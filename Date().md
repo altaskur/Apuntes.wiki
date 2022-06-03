@@ -1,0 +1,7 @@
+Date()
+
+
+
+### Relacionados
+
+* [[toLocaleDateString()]]

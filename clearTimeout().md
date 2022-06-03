@@ -16,6 +16,6 @@ document.querySelector("input[type=button]").addEventListener('click', () =>{
 
 ```
 
-Relacionados
-***
-[[setInterval()]]
+### Relacionados
+
+* [[setInterval()]]

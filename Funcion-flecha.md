@@ -1,4 +1,5 @@
 # Función flecha
+
 Una función flecha es una forma compacta de crear una función
 Tiene dos inconvenientes principales:
   * no se puede usar this
@@ -21,7 +22,7 @@ function altasFuncion(){
 
 ```
 
-Relacionados
-***
-[[clearInterval()]]
-[[POO]]
+### Relacionados
+
+* [[clearInterval()]]
+* [[POO]]
