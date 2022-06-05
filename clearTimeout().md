@@ -7,8 +7,7 @@ Para ello debemos llamar a la identificación asociada a la función.
 ```
 setInterval(contador());
 
-Caso práctico
-***
+Caso práctico:
 
 document.querySelector("input[type=button]").addEventListener('click', () =>{
     window.clearTimeout(contador);
