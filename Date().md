@@ -41,8 +41,9 @@ let year = today.getFullYear();
 console.log(day); // 2022
 ```
 
-## .toLocaleDateString()
-Nos devuelve un [[String]] al idioma y la forma especificada, ver [[toLocaleDateString]] para más detalles
+## .[[toLocaleDateString()]]
+Nos devuelve un [[String]] al idioma y la forma especificada, ver [[toLocaleDateString()]
+
 
 # Relacionados
 
