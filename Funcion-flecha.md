@@ -8,7 +8,7 @@ Tiene dos inconvenientes principales:
 # Ejemplo:
 ```
 Primera forma:
-let altasVariable = () => {
+let altasVariable = ( ) => {
 }
 
 Segunda forma:

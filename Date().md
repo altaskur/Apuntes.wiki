@@ -6,7 +6,43 @@ Por lo tanto tiene una limitación de ±8,640,000,000,000,000 milisegundos.
 Trabaja en milisegundos.
 
 ## new Date()
-Nos devuelve la fecha, en forma de objeto en formato de hora local, es decir la hora del cliente incluida su zona horaria.
+Nos devuelve la fecha, en forma de objeto en formato de hora local, es decir la hora del cliente incluida su zona horaria. 
+
+```
+
+let today = new Date(  );
+
+```
+
+### .getDate()
+Nos devuelve el día del mes del objeto Date() en formato 1 - 31.
+
+```
+let day = today.getDate();
+
+console.log(day); //  3
+
+```
+
+### .getMonth()
+Nos devuelve el mes del objeto Date() en formato 0-11.
+
+```
+let month = today.getMonth();
+
+console.log(month); // 8
+
+```
+
+### .getFullYear()
+Nos devuelve el año del objeto Date() en formato 1000 y 9999.
+
+```
+let year = today.getFullYear();
+
+console.log(day); // 2022
+
+```
 
 ### Relacionados
 
