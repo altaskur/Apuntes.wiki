@@ -5,7 +5,9 @@ El objeto Date(), devuelve una fecha, de un momento determinado, desde 1 de Ener
 Por lo tanto tiene una limitación de ±8,640,000,000,000,000 milisegundos.
 Trabaja en milisegundos.
 
-## new Date()
+## Métodos
+
+### new Date()
 Nos devuelve la fecha, en forma de objeto en formato de hora local, es decir la hora del cliente incluida su zona horaria. 
 
 ```
