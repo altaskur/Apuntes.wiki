@@ -17,7 +17,6 @@ Segunda forma:
 Función tradicional:
 
 function altasFuncion(){
-
 }
 
 ```
