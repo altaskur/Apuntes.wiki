@@ -59,16 +59,17 @@ El estilo de los días `"dateStyle"` y las horas  `"timeStyle"` se clasifican en
 > "2-digit" // 01
 
 * hour
->
->
+> "numeric" // 1
+> "2-digit" // 01
 
 * minute
->
->
+> "numeric" // 1
+> "2-digit" // 01
 
 * second
 >
->
+> "numeric" // 1
+> "2-digit" // 01
 
 * timeZone
  >   Usa el formato de tiempo de [IANA](https://www.iana.org/time-zones)
