@@ -51,26 +51,26 @@ Este método elimina las escuchas (eventListener) de cada eventTarget, una vez l
 ### Click
 Cuando el puntero del ratón es pulsado en el elemento. 
 
-### MouseDown
+* MouseDown
 Cuando en el elemento un botón del puntero es presionado.
 
-### MouseUp
+* MouseUp
 Cuando en el elemento un botón del puntero se suelta.
 
-### MouseOver
+* MouseOver
 Cuando entra el puntero dentro del elemento.
 
-#### Atributos
-screenX, screenY, clientX, clientY, altKey, ctrlKey, shiftKey, metaKey, button, detail.
+### Atributos
+> screenX, screenY, clientX, clientY, altKey, ctrlKey, shiftKey, metaKey, button, detail.
 
-### MouseMove
+* MouseMove
 Cuando el puntero cambia de posición dentro del elemento
 
-### MouseOut
+* MouseOut
 Cuando el puntero sale del elemento.
 
-#### Atributos
-screenX, screenY, clientX, clientY, altKey, ctrlKey, shiftKey, metaKey
+### Atributos
+> screenX, screenY, clientX, clientY, altKey, ctrlKey, shiftKey, metaKey
 
 ## De teclado
 
