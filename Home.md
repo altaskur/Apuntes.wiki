@@ -8,3 +8,4 @@ iré creando apuntes y teoría surgida en los proyectos que vaya realizando.
 Apartados:
 * [[JavaScript]]
 * [[Node-js]]
+* [[Rust]]

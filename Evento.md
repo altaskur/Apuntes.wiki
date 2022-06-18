@@ -46,8 +46,9 @@ Este método elimina las escuchas (eventListener) de cada eventTarget, una vez l
 
 # Tipos de eventos
 
-## De Ratón
+## De ratón
 
 ## De teclado
 
 ## De HTML
+
