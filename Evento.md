@@ -22,20 +22,25 @@ Si se quiere detener la propagación del mismo se puede utilizar el método `sto
 Este método registra el evento que ha de ser escuchado. si se declaran múltiples eventos con el mismo eventTarget las duplicidades se descartan.
 ### Parámetros
 > type Tipo de evento a escuchar
+
 > listener El tipo de EventListener
+
 > useCapture Si se establece en True, no activa los bubbles
 
 ## dispatchEvent
 Lanza un evento directamente, es el último paso dentro del proceso de eventos.
 ### Parámetros
 > evt Especifica el tipo de evento
+
 El valor de retorno es un booleano
 
 ## removeEventListener
 Este método elimina las escuchas (eventListener) de cada eventTarget, una vez llamado, no se podrá volver a escuchar
 ### Parámetros
 > type Tipo de evento a eliminar
+
 > listener El tipo de EventListener a eliminar
+
 > useCapture Si se establece en True, no activa los bubbles
 
 
