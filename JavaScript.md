@@ -2,9 +2,12 @@
 * [[setInterval()]]
 * [[clearTimeout()]]
 * [[toLocaleDateString()]]
+* [[includes()]]
 
 # Objetos
 * [[Date()]]
+* [[Arrays]]
+* [[Objetos]]
 
 # Operadores
 * [[Ternarios]]

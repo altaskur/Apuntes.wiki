@@ -27,4 +27,4 @@ console.log(ternario); // No es 4
 ### Relacionados
 * [[Funcion-flecha]]
 * [[If]]
-*[[Boleanos]]
+* [[Boleanos]]
