@@ -1,65 +1,119 @@
-// identidad de la persona a nivel local
+# Descripción 
+Es un software de control de versiones, que nos permite gestionar y publicar nuestros 
+proyectos, así como la creación de puntos de control durante el desarrollo de los mismos.
+
+
+# Comandos que más uso
+
+## Crear o establecer una identidad de persona a nivel local
+
+```
 git config user.name "nombre de usuario"
 git config user.email "email"
+```
 
-// Inicio del repo
+## Inicio del repositorio
+
+```
 git init 
+```
 
-// Renombrado de rama
+## Clonar proyectos existentes
+```
+git clone "url" "ruta"
+```
+
+## Creación y renombrado de una rama
+```
 git branch -m 
+```
 
-// Cambias entre ramas existentes
-git checkout "nombreRama"
-
-// Creas una rama a partir de la rama actual
+## Creación una rama a partir de la rama actual
+```
 git checkout -b "nombreRama"
+```
 
-// Comprueba el estado
+## Cambio entre ramas existentes
+```
+git checkout "nombreRama"
+```
+
+
+## Comprueba el estado del repositorio
+```
 git status
-
+```
+### Tipos de estado
 untraked = Nuevos archivos
 staged = Preparado para el commit
 
-// añadir archivos
+## Añadir archivos
+```
 git add "archivo" o no
+```
 
-// crear un comit
+
+## Crear un commit
+```
 git commit 
-git commit -m "Titulo" 
+git commit -m "Título" 
+git commit -m "Título" -m "SubTítulo"
+```
 
-// mostrar los comits
+
+## Mostrar los commits
+```
 git log
 git log -n "numero de commits"
+```
 
-// Trabajar con los remotos
+
+## Trabajar con los remotos
+```
 git remote
 git remote add
+```
 
-// Subir los cambios a la rama remota
+
+## Subir los cambios a la rama remota
+```
 git push 
 git push "remoto" "rama"
+```
 
-// vincula el push al remoto
+
+## Vincula el push al remoto
+```
 git push -u "remoto" "rama"
+```
 
-// clonar proyectos
-git clone "url" "ruta"
 
-// traerse los cambios de la misma rama
-// no notifica los conflictos
+## Traerse los cambios de la misma rama
+no notifica los conflictos
+```
 git pull
+```
 
-// traerse los cambios de otra rama
-// notifica los conflictos
+
+## Traerse los cambios de otra rama
+notifica los conflictos
+```
 git merge
+```
 
-// eliminar commits del log
+## Eliminar commits del log
+```
 git rebase -i "hash del commit padre" 
+```
 
-// "abortar operación"
+## Abortar Rebase
+```
 git rebase --abort
+```
 
+## Estructura de ramas recomendada
+```
 # Ramas
 ## main
 ## dev
-## 
+```
