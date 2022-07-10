@@ -68,12 +68,14 @@ git log -n "numero de commits"
 ```
 
 
-## Trabajar con los remotos
+## Ver repositorios remotos
 ```
 git remote
-git remote add
 ```
-
+## Añadir repositorios remotos
+```
+git remote add "name" "identity"
+```
 
 ## Subir los cambios a la rama remota
 ```
