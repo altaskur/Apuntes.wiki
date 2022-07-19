@@ -119,3 +119,25 @@ git rebase --abort
 ## main
 ## dev
 ```
+
+## Generar clave ssh
+Para comunicarse con el servidor de Github, de una manera mas segura
+es aconsejable utilizar una conexión cifrada, mediante el par de claves
+publica - privada.
+
+Para ello generamos el par de claves con el siguiente comando:
+
+Windows:
+> ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+
+Después en Github, en el sub-apartado SSH y GPG Keys de Opciones, introducimos la clave pública.
+
+Para indicarle a Git que vamos a añadir una fuente remota mediante este método
+simplemente copiamos el enlace que aparece en el apartado "code" del repositorio.
+
+
+Ejemplo:
+> git@github.com:altaskur/Buscaminas.git
+
+git remote add "name" "identity"
+> git remote add "origin" "git@github.com:altaskur/Buscaminas.git"
