@@ -128,7 +128,7 @@ publica - privada.
 Para ello generamos el par de claves con el siguiente comando:
 
 Windows:
-> ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+> ssh-keygen -b 4096 -C "email" -t rsa
 
 Después en Github, en el sub-apartado SSH y GPG Keys de Opciones, introducimos la clave pública.
 
