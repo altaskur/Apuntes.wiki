@@ -30,7 +30,7 @@ Pasar un argumento de indicador, como un booleano a una función es una práctic
 # Comentarios
 El único comentario bueno, es aquel que no se tiene que escribir. El código tiene que ser lo suficientemente claro y descriptivo para no necesitar comentarios. Los comentarios NO compensan un código confuso o desorganizado.
 
-No comentar el código. Elimina el código, para guardar están los sistemas de control (GIT)
+No comentar el código. Elimina el código, para guardar están los sistemas de control (GIT).
 
 ## //TODO:
 Estos comentarios son usados para indicar algo, que se debería haber echo y que no se ha producido.
