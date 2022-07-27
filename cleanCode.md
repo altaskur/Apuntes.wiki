@@ -80,3 +80,13 @@ Los objetos, tienen variables privadas y funciones Públicas.
 # Procesar errores
 A la hora de realizar una excepción hay que asegurarse de que estas muestren correctamente el contexto y el error
 y hay que guardar los registros en la aplicación.
+
+## No utilizar NULL
+al utilizar null generamos una interrupción en el código, lo que propensa a más errores, es más sencillo generar listas vacías que permitan
+manejar los errores in verse interrumpido el programa.
+
+## Flujo de código
+En ocasiones nos vemos tentados a utilizar comprobaciones que rompen con el sentido de la lectura de nuestro código
+en este caso es mejor preparar un método más inclusivo que nos permita leer el código sin interrupciones.
+
+
