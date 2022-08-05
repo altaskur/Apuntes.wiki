@@ -4,6 +4,14 @@
 # Modo de escritura
     En Rust, esta establecido el modo Snake_case.
 
+
+# Ejecutar y compilar sin mensajes vervose
+```
+    cargo run --quiet 
+    cargo run -q
+```
+
+
 # Tipos de datos
 
 ## String 
@@ -12,28 +20,6 @@ Es un conjunto de caracteres de todo tipo, que se pueden modificar.
 
 ## &str
 Un conjunto de caracteres, con tamaño conocido y inmutable.
-
-
-## Finalizar estructuras
-Al crear las estructuras estas solo la última debe acabar en ";";
-
-```
-struct Student{ name: String, level: u8, remote: bool }
-
-struct Grades(char, char, char, char, f32);
-
-fn main() {
-    
-}
-
-```
-
-
-# Ejecutar y compilar sin mensajes vervose
-```
-    cargo run --quiet 
-    cargo run -q
-```
 
 
 # Estructuras
@@ -49,7 +35,19 @@ fn main() {
     let name_1 = Studen { name: String::from("Shateryon"), level: 5, remote: false}
 }
 ```
+## Finalizar estructuras
+Al crear las estructuras estas solo la última debe acabar en ";";
 
+```
+struct Student{ name: String, level: u8, remote: bool }
+
+struct Grades(char, char, char, char, f32);
+
+fn main() {
+    
+}
+
+```
 
 # Funciones
 Para indicar que una función va a devolver un valor, debemos indicarlo con una `->`  y el tipo de valor a devolver.
