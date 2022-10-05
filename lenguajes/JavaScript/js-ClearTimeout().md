@@ -1,6 +1,6 @@
 # clearTimeout()
 
-Permite cancelar una acción relativa como la creada en [[setInterval()]].
+Permite cancelar una acción relativa como la creada en [[js-setInterval()]].
 Para ello debemos llamar a la identificación asociada a la función.
 
 ## Ejemplo
@@ -17,4 +17,4 @@ document.querySelector("input[type=button]").addEventListener('click', () =>{
 
 ### Relacionados
 
-* [[setInterval()]]
+* [[js-setInterval()]]

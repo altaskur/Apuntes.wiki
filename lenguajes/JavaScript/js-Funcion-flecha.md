@@ -25,5 +25,5 @@ function altasFuncion(){
 
 ## Relacionados
 
-* [[clearTimeout()]]
+* [[js-clearTimeout()]]
 * [[POO]]

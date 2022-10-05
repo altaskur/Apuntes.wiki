@@ -10,7 +10,7 @@ Trabaja en milisegundos.
 
 ### new Date()
 
-Nos devuelve la fecha, en forma de objeto en formato de hora local, es decir la hora del cliente incluida su zona horaria. 
+Nos devuelve la fecha, en forma de objeto en formato de hora local, es decir la hora del cliente incluida su zona horaria.
 
 ``
 let today = new Date(  );
@@ -45,11 +45,11 @@ let year = today.getFullYear();
 console.log(day); // 2022
 ``
 
-### .[[toLocaleDateString()]]
+### .[[js-toLocaleDateString()]]
 
 Nos devuelve un [[String]] al idioma y la forma especificada, ver [[toLocaleDateString()]
 
 ## Relacionados
 
-* [[toLocaleDateString()]]
-* [[String]]
+* [[js-toLocaleDateString()]]
+* [[js-String]]

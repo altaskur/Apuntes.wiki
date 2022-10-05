@@ -14,7 +14,7 @@ Todo evento tiene un objetivo `target`, registrado en el atributo `target` del e
 
 ## Captura del evento
 
-El proceso de captura se origina en la parte superior del DOM, y se va propagando hacia abajo de forma simétrica. 
+El proceso de captura se origina en la parte superior del DOM, y se va propagando hacia abajo de forma simétrica.
 
 ### Propagación de la captura
 

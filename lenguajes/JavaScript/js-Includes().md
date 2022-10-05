@@ -19,6 +19,6 @@ Devuelve como resultado un booleano.
 
 ### Relacionados
 
-* [[Ternarios]]
-* [[Boleanos]]
-* [[Arrays]]
+* [[js-Ternarios]]
+* [[js-Boleanos]]
+* [[js-Arrays]]

@@ -43,6 +43,6 @@ Return implícito
 
 ### Relacionados
 
-* [[Funcion-flecha]]
+* [[js-Funcion-flecha]]
 * [[If]]
-* [[Boleanos]]
+* [[js-Boleanos]]
